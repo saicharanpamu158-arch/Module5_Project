@@ -1,0 +1,30 @@
+# Project Introduction: Agent Workflow – Smart Daily Assistant
+practical project: **Agent Workflow – Smart Daily Assistant**.
+
+Until now, we have learned about LLMs, LangChain, Tool Calling, and LangGraph. We have also understood how to create Nodes, Edges, and State Graphs.
+
+Now, we are going to combine these concepts and build a practical AI Agent application.
+
+The main objective of this project is to understand:
+
+- How an AI Agent works.
+- How an agent uses tools to perform tasks.
+- How it maintains state and memory.
+- How it interacts with a database to store and retrieve information.
+- How Human-in-the-Loop works and why human approval is important.
+- How to handle errors and exceptions during tool execution.
+- How multiple agents can work together to perform different tasks.
+
+We are going to build a **Smart Daily Assistant** that can manage expenses and tasks.
+
+For example:
+
+- If a user asks the agent to add an expense, the agent uses the Expense Tool to store the expense in the database.
+- If a user asks, 'Show me my expenses', the agent uses the appropriate tool to retrieve expense records from the database and display them.
+- If a user wants to create a task, the agent prepares the task and asks for human approval before saving it.
+- If something goes wrong during tool execution or database operations, the application handles the error instead of crashing.
+- We will also understand how specialized agents, such as Expense Agent and Task Agent, can work together under a Supervisor Agent.
+
+The application uses an SQLite database to store and retrieve information.
+
+Through this project, you will understand how different components, such as State, Nodes, Edges, Tools, Human-in-the-Loop, Error Handling, and Multi-Agent Architecture, work together to build intelligent AI Agent applications."
