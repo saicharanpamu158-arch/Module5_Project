@@ -50,7 +50,7 @@ If the user says no, the reject node finishes without saving.
 - Error handling: validation and try/except blocks
 - Multi-agent: Supervisor, Expense Agent and Task Agent
 
-## Teaching note
+## note
 The code uses the same StateGraph, node, edge, conditional edge, START,
 END, compile and invoke patterns used in class. Supervisor routing uses
 simple Python keyword checks; specialist agents use Ollama tool calling.
